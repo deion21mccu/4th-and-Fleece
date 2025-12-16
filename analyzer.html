@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>4th&Fleece - Trade Analyzer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="sidebar">
+        <a href="index.html"><span class="icon">🏆</span> Rankings</a>
+        <a href="movers.html"><span class="icon">📉</span> Movers</a>
+        <a href="analyzer.html"><span class="icon">⚖️</span> Trade AI</a>
+        <a href="minigame.html"><span class="icon">🏈</span> Extra Point</a>
+    </div>
+
+    <div class="container">
+        <h1>Trade Referee</h1>
+        
+        <div id="db-status" style="margin-bottom:20px; font-size:0.9rem;">Initializing...</div>
+        
+        <div class="card" style="display:block;">
+            
+            <div class="trade-builder-section">
+                <h3 style="color: #3b82f6;">SIDE A RECEIVES</h3>
+                <div class="search-box">
+                    <input type="text" id="inputA" placeholder="Loading players..." disabled autocomplete="off">
+                    <div id="listA" class="autocomplete-items"></div>
+                </div>
+                <ul id="selectedA" class="roster-list"></ul>
+            </div>
+
+            <hr style="border-color: #333; margin: 20px 0;">
+
+            <div class="trade-builder-section">
+                <h3 style="color: #ef4444;">SIDE B RECEIVES</h3>
+                <div class="search-box">
+                    <input type="text" id="inputB" placeholder="Loading players..." disabled autocomplete="off">
+                    <div id="listB" class="autocomplete-items"></div>
+                </div>
+                <ul id="selectedB" class="roster-list"></ul>
+            </div>
+            
+            <br>
+            <button class="btn-primary" onclick="analyzeTrade()">ANALYZE TRADE</button>
+        </div>
+
+        <div id="result" style="display:none;"></div>
+    </div>
+
+    <script src="js/players.js"></script>
+    <script src="js/analyzer.js"></script>
+</body>
+</html>

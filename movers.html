@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>4th&Fleece - Market Movers</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="sidebar">
+        <a href="index.html"><span class="icon">🏆</span> Rankings</a>
+        <a href="movers.html" class="active"><span class="icon">📉</span> Movers</a>
+        <a href="analyzer.html"><span class="icon">⚖️</span> Trade AI</a>
+        <a href="minigame.html"><span class="icon">🏈</span> Extra Point</a>
+    </div>
+
+    <div class="container">
+        <h1>Market Movers</h1>
+        <div id="db-status" style="display:none;"></div>
+
+        <div style="display:flex; gap:20px; flex-wrap:wrap;">
+            
+            <div style="flex:1; min-width:300px;">
+                <h3 style="color:var(--success); border-bottom: 2px solid var(--success);">🚀 RISERS (Adds)</h3>
+                <div id="risers-list"></div>
+            </div>
+
+            <div style="flex:1; min-width:300px;">
+                <h3 style="color:var(--brand-red); border-bottom: 2px solid var(--brand-red);">📉 FALLERS (Drops)</h3>
+                <div id="fallers-list"></div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/players.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

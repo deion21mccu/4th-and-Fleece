@@ -1,0 +1,9 @@
+node_modules/
+.env
+.DS_Store
+git init
+git add .
+git commit -m "Initial commit - Ready for kickoff"
+git branch -M main
+git remote add origin https://github.com/deion21mccu/4th-and-fleece.git
+git push -u origin main
